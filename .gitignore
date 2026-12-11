@@ -1,0 +1,23 @@
+# application binaries and packages
+*.ipa
+*.app/
+*.dylib
+*.framework/
+*.appex/
+
+# IDA databases
+*.i64
+*.idb
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+
+# tool caches
+.cache/
+*.syms
+*.xidx
+__pycache__/
+
+.DS_Store

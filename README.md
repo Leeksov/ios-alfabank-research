@@ -4,8 +4,6 @@ Static reverse engineering of **Arena 1.2.0** (`com.aarena.app`): the Alfa-Bank 
 
 The focus is on the client-side security controls: what exists, how it is implemented, and what it actually enforces.
 
-> Private research notes. The repository contains no application binaries, only findings, derived data and tooling.
-
 ## Findings
 
 | Area | Result | Details |
